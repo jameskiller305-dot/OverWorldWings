@@ -1,0 +1,19 @@
+name: OverworldWings
+version: '${project.version}'
+main: dev.overworldwings.OverworldWingsPlugin
+api-version: '1.21'
+description: Overworld Wings - a nature and wind elytra with the Windburst ability.
+author: OverworldWings
+commands:
+  overworldwings:
+    description: Admin command for Overworld Wings
+    usage: /<command> give [player] | reload
+    aliases: [owings]
+    permission: overworldwings.admin
+permissions:
+  overworldwings.admin:
+    description: Give Overworld Wings and reload the config
+    default: op
+  overworldwings.use:
+    description: Use the Windburst ability
+    default: true

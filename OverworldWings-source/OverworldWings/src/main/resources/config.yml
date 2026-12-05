@@ -1,0 +1,28 @@
+# Windburst ability
+cooldown-seconds: 8
+# Forward speed of the burst (a firework rocket is about 1.5)
+boost-strength: 1.8
+# How long the burst keeps accelerating you, in ticks (20 ticks = 1 second)
+boost-ticks: 15
+
+# The powerful gust of wind around you when Windburst activates
+gust:
+  push-entities: true   # blow nearby mobs and players away from you
+  radius: 4.0
+  push: 0.9
+
+# How the ability is triggered while gliding with the Wings equipped.
+# Right-click is ignored while holding a firework rocket so rockets keep working.
+activation:
+  right-click: true
+  swap-key: true      # the "swap item with offhand" key (default F)
+
+# Overworld Wings never break if true
+unbreakable: true
+
+# Crafting recipe (needs a server restart to change):
+#   _ B _
+#   L E L      B = Breeze Rod, L = any Leaves, E = Elytra, F = Feather
+#   F _ F
+recipe:
+  enabled: true
